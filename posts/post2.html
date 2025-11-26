@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>博客搭建心得 - 我的个人博客</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✍️</text></svg>">
+</head>
+<body>
+    <!-- 头部 -->
+    <header>
+        <div class="container">
+            <a href="../index.html" class="logo">我的博客</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">首页</a></li>
+                    <li><a href="#">分类</a></li>
+                    <li><a href="../about.html">关于我</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle" aria-label="切换主题">
+                🌙
+            </button>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main>
+        <div class="post-detail">
+            <a href="../index.html" class="back-btn">← 返回首页</a>
+            <div class="post-date">2024-01-16</div>
+            <h1 class="post-title">博客搭建心得</h1>
+            <div class="post-content">
+                <p>搭建完个人博客后，我想分享一些心得和体会，希望能对想要搭建自己博客的朋友有所帮助。</p>
+                
+                <h2>选择静态网站的原因</h2>
+                <p>在搭建博客之前，我考虑了多种方案，包括使用WordPress、Hexo、Hugo等框架，最终选择了纯静态网站的方式。主要原因有：</p>
+                <ul>
+                    <li><strong>简单易用</strong>：不需要安装数据库，不需要配置服务器，只需要编写HTML、CSS和JavaScript文件即可。</li>
+                    <li><strong>加载速度快</strong>：静态网站没有动态内容，加载速度非常快，用户体验好。</li>
+                    <li><strong>安全可靠</strong>：静态网站没有后端代码，不容易受到黑客攻击。</li>
+                    <li><strong>免费部署</strong>：可以使用GitHub Pages、Vercel、Netlify等平台免费部署。</li>
+                    <li><strong>易于维护</strong>：只需要管理少量文件，不需要担心服务器维护和数据库备份。</li>
+                </ul>
+                
+                <h2>博客的基本结构</h2>
+                <p>我的博客采用了简单清晰的结构：</p>
+                <ul>
+                    <li><strong>首页</strong>：展示文章列表，包含标题、发布日期、摘要、分类和标签。</li>
+                    <li><strong>文章详情页</strong>：展示完整的文章内容，包含返回首页按钮。</li>
+                    <li><strong>关于页</strong>：介绍博主的基本信息。</li>
+                    <li><strong>分类系统</strong>：可以按分类筛选文章。</li>
+                    <li><strong>搜索功能</strong>：可以搜索文章标题和摘要。</li>
+                    <li><strong>主题切换</strong>：支持日间模式和夜间模式。</li>
+                </ul>
+                
+                <h2>技术实现要点</h2>
+                <p>在实现博客功能时，我主要关注了以下几个方面：</p>
+                
+                <h3>1. 响应式设计</h3>
+                <p>使用CSS Grid和Flexbox实现了响应式布局，确保博客在不同设备上都能正常显示。</p>
+                
+                <h3>2. 数据管理</h3>
+                <p>使用JSON文件存储文章数据，包括标题、日期、摘要、分类、标签和文件路径。通过JavaScript动态加载和渲染文章列表。</p>
+                
+                <h3>3. 交互功能</h3>
+                <p>实现了文章搜索、分类筛选、主题切换等交互功能，提升了用户体验。</p>
+                
+                <h3>4. 性能优化</h3>
+                <p>使用了CSS变量、异步加载等技术，优化了博客的性能和加载速度。</p>
+                
+                <h2>搭建博客的收获</h2>
+                <p>通过搭建个人博客，我收获了很多：</p>
+                <ul>
+                    <li>巩固了HTML、CSS和JavaScript的基础知识。</li>
+                    <li>学习了响应式设计和性能优化的方法。</li>
+                    <li>掌握了静态网站的部署和管理技巧。</li>
+                    <li>培养了自己的写作习惯和分享精神。</li>
+                </ul>
+                
+                <h2>给初学者的建议</h2>
+                <p>如果你也想搭建自己的博客，我有以下几点建议：</p>
+                <ol>
+                    <li><strong>从小规模开始</strong>：不要一开始就追求复杂的功能，可以先搭建一个简单的博客，然后逐步添加功能。</li>
+                    <li><strong>学习基础知识</strong>：掌握HTML、CSS和JavaScript的基础知识，这对搭建博客非常重要。</li>
+                    <li><strong>参考优秀案例</strong>：可以参考一些优秀的博客网站，学习它们的设计和功能。</li>
+                    <li><strong>坚持更新</strong>：博客搭建完成后，要坚持更新文章，这样才能吸引更多的读者。</li>
+                    <li><strong>不断改进</strong>：根据用户的反馈和自己的使用体验，不断改进博客的设计和功能。</li>
+                </ol>
+                
+                <p>搭建个人博客是一个很好的学习和分享方式，希望更多的人能够拥有自己的博客，记录生活，分享知识，交流思想。</p>
+            </div>
+        </div>
+        
+        <!-- 评论区 -->
+        <div class="comments-section">
+            <h3>评论</h3>
+            <p>评论功能正在建设中，敬请期待！</p>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 我的个人博客. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../script.js"></script>
+</body>
+</html>
